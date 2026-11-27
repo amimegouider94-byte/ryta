@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "omniroute": {
+      "command": "node",
+      "args": [
+        "D:/omniroute/npm-global/node_modules/omniroute/bin/mcp-server.mjs"
+      ],
+      "env": {
+        "OMNIROUTE_PORT": "20128",
+        "OMNIROUTE_API_KEY": "sk-286bd0687e9e9f09-825e9a-b62c9fa4"
+      }
+    }
+  }
+}
